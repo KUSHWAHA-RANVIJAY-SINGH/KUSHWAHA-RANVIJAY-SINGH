@@ -20,8 +20,8 @@ I'm passionate about software development and open-source collaboration. With a 
 - API Integrations and Back-end Development
 
 ## 📫 How to Reach Me
-- Email: ranvijaykushwaha77@gmail.com
-- LinkedIn: [linkedin.com/in/ranvijay-kushwaha](https://www.linkedin.com/in/ranvijay-kushwaha)
+- Email: ranvijaysingh1588@gmail.com
+- LinkedIn: [linkedin.com/in/ranvijay-kushwaha](https://www.linkedin.com/in/ranvijay-singh-abc3037/)
 - GitHub: [github.com/KUSHWAHA-RANVIJAY-SINGH](https://github.com/KUSHWAHA-RANVIJAY-SINGH)
 
 ## 😄 Pronouns
