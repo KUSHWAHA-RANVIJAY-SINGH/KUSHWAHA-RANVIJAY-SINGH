@@ -6,7 +6,7 @@
 
 Building scalable web applications, real-time systems, and clean developer experiences from Rajkot, Gujarat, India.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-my--portfolio--3037-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://my-portfolio-3037.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ranvijay.hitechcrest.com-0F172A?style=for-the-badge)](https://ranvijay.hitechcrest.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranvijay-singh-abc3037/)
 [![Email](https://img.shields.io/badge/Email-ranvijaysingh1588%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranvijaysingh1588@gmail.com)
 
@@ -76,7 +76,7 @@ I am a **Full-Stack Software Developer** focused on designing and shipping relia
 | [**Docker-Learn**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/Docker-Learn) | Backend architecture & containerization lab covering Dockerized Node.js services, layer caching, network bridges, and multi-container setups. | Docker, Node.js |
 | [**AI-Code-Reviewer**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/AI-Code-Reviewer) | Web application focused on automated code review workflows. | JavaScript, CSS |
 | [**Vehicle Rental System**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/Vehicle-Rental-System) | End-to-end vehicle booking and rental management web application. | JavaScript |
-| [**Developer Portfolio**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/Portfolio) | Personal portfolio showcasing projects, skills, and contact links ([Live Site](https://my-portfolio-3037.netlify.app/)). | JavaScript |
+| [**Developer Portfolio**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/Portfolio) | Personal portfolio showcasing projects, skills, and contact links ([Live Site](https://ranvijay.hitechcrest.com/)). | JavaScript |
 | [**DSA Series**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/DSA-Series) & [**LeetCode**](https://github.com/KUSHWAHA-RANVIJAY-SINGH/Leetcode) | Structured Data Structures & Algorithms implementations and competitive problem solutions. | Java |
 
 ---
@@ -92,6 +92,6 @@ I am a **Full-Stack Software Developer** focused on designing and shipping relia
 <div align="center">
 
 **Let's build something impactful together.**  
-Reach out via [Email](mailto:ranvijaysingh1588@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ranvijay-singh-abc3037/) • [Portfolio](https://my-portfolio-3037.netlify.app/)
+Reach out via [Email](mailto:ranvijaysingh1588@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ranvijay-singh-abc3037/) • [Portfolio](https://ranvijay.hitechcrest.com/)
 
 </div>
